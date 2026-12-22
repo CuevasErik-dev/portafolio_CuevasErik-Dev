@@ -11,7 +11,14 @@ function Contact() {
             <p className="text-slate-500 dark:text-zinc-400 mb-8 text-sm sm:text-base">
                 ¿Tienes alguna propuesta o quieres charlar sobre un proyecto? ¡Escríbeme!
             </p>
-
+            <div className="flex flex-col items-center gap-2 mb-6 text-center">
+                <p className="text-sm font-medium text-slate-700 dark:text-zinc-300">
+                    Remoto o Híbrido
+                </p>
+                <span className="inline-block text-xs font-mono text-violet-600 dark:text-violet-400 bg-violet-500/10 px-3 py-1 rounded-full border border-violet-500/20">
+                    Disponible para tiempo completo · Roles Frontend / Full-Stack Jr.
+                </span>
+            </div>
 
             <div className="flex gap-8 items-center justify-center bg-slate-50 dark:bg-zinc-900/50 border border-slate-100 dark:border-zinc-800/80 p-5 rounded-2xl shadow-sm max-w-xs mx-auto">
                 <a

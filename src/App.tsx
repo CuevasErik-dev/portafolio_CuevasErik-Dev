@@ -2,6 +2,7 @@ import "./App.css";
 import Footer from "./components/layout/Footer";
 import Navbar from "./components/layout/Navbar";
 import Contact from "./components/sections/Contact";
+import Experiencia from "./components/sections/Experience";
 import Hero from "./components/sections/Hero";
 import ProjectSection from "./components/sections/ProjectSection";
 import Skills from "./components/sections/Skills";
@@ -13,8 +14,10 @@ function App() {
       <div className="" id="inicio">
         <Hero />
       </div>
+      <div id="experiencia">
+        <Experiencia/>
+      </div>
       <div id="proyectos">
-
         <ProjectSection />
       </div>
       <div id="habilidades">
