@@ -10,7 +10,7 @@ const handleClick = () => {
 const downloadCV = () => {
     download(
         {
-            file: "CV-Erik_Israel_Cuevas_Hernandez.pdf", 
+            file: "documents/Erik-Israel-Cuevas-Hernández.pdf", 
             nameDownload: "CV-Erik_Israel_Cuevas_Hernandez.pdf"
         })
 }
