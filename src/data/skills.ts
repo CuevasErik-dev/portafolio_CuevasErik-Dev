@@ -1,5 +1,6 @@
+import { GrOracle } from "react-icons/gr";
 import type { SkillsCategory } from "../types";
-import { SiBootstrap, SiExpo, SiGit, SiGithub, SiHtml5, SiJavascript, SiOpenjdk, SiPostman, SiPython, SiReact, SiSpring, SiTailwindcss, SiTypescript, SiVuedotjs } from "react-icons/si";
+import { SiAngular, SiBootstrap, SiExpo, SiGit, SiGithub, SiHtml5, SiJavascript, SiMysql, SiNgrx, SiOpenjdk, SiPostman, SiReact, SiSpring, SiTailwindcss, SiTypescript, SiVuedotjs } from "react-icons/si";
 export const skills: SkillsCategory[] = [
   {
     id: 1,
@@ -37,21 +38,33 @@ export const skills: SkillsCategory[] = [
       },
       {
         id: 6,
+        name: 'Angular',
+        Icono: SiAngular, 
+        className:"text-[#DD0031]"
+      },
+      {
+        id: 7,
         name: "Bootstrap", 
         Icono: SiBootstrap,
         className: "text-[#7952B3]"
       },
       {
-        id: 7,
+        id: 8,
         name: "Tailwind CSS",
         Icono: SiTailwindcss,
         className: "text-[#06B6D4]"
       },
       {
-        id: 8,
+        id: 9,
         name: "Expo",
         Icono: SiExpo,
         className: "text-[#000020] dark:text-[#FFFFFF]"
+      },
+      {
+        id: 10,
+        name: "NGRX",
+        Icono: SiNgrx,
+        className: "text-[#BA2BD2]"
       },
     ],
   }, 
@@ -73,9 +86,15 @@ export const skills: SkillsCategory[] = [
       },
       {
         id: 3,
-        name: "Python",
-        Icono: SiPython,
+        name: "MySql",
+        Icono: SiMysql,
         className: "text-[#306998]" 
+      },
+      {
+        id: 3,
+        name: "Oracle Database",
+        Icono:GrOracle,
+        className: "text-[#C74634]" 
       },
     ]
   },
